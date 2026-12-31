@@ -1,0 +1,40 @@
+# Local image-generation work
+/outputs/
+/output/
+/draft/
+/batches/
+/research/
+/private/
+/local/
+/recovery/
+**/local-settings.json
+*.library/
+*.jsonl
+
+# Credentials and local configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Generated media and bundles. Allow only the approved showcase files.
+*.[pP][nN][gG]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[wW][eE][bB][pP]
+*.[gG][iI][fF]
+*.mp4
+*.zip
+!/.agents/skills/food-art/assets/01-silkworm-bridge.jpg
+!/.agents/skills/food-art/assets/02-dancer-on-bridge.jpg
+!/.agents/skills/food-art/assets/03-paper-window.jpg
+!/.agents/skills/food-art/assets/04-maple-bank.jpg
+!/.agents/skills/food-art/assets/05-boat-in-green-waves.jpg
+
+# Interpreter and editor outputs
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
