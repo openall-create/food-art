@@ -54,6 +54,6 @@ codex
 
 ## 许可
 
-Skill、调用配置和文档使用 [MIT 许可](LICENSE)。五张示范图用于作品展示及在本 Skill 中作为取景参考，其他用途需另行取得授权。
+本仓库的 Skill、调用配置、文档和五张示范图均以 [MIT 许可](LICENSE) 免费开放。欢迎直接使用、修改、分享和商用，无需另行申请授权。分发副本或实质性部分时，请保留版权声明和许可证文本。
 
 安装说明的组织方式参考了 [human-writing](https://github.com/KKKKhazix/human-writing)。
