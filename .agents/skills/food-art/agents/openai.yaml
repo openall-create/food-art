@@ -1,6 +1,6 @@
 interface:
   display_name: "美食入画"
   short_description: "用真实食材构成原创场景，完整拍到一只盘"
-  default_prompt: "使用 $food-art 生成一张原创食材造景图，整盘入镜，保存原图。"
+  default_prompt: "用 $food-art 生成 1 张原创食材造景图，题材随机。用可辨认的食材摆出一个有动作的小场景。直接生图。整只盘子入镜，四边只露窄桌边。遮题复核后，把 PNG 原图和实际生图提示词保存到本项目。"
 policy:
   allow_implicit_invocation: false

@@ -1,22 +1,46 @@
 # 美食入画 · Food Art
 
-**让 Agent 用食材摆出一幅画，并实际生成一张整盘美食图。** 缩小能读出动作和空间，放大能认出食材。适合单张试作和随机题材系列。
+[快速安装](#快速安装) · [怎么用](#怎么用) · [作品示范](#作品示范) · [许可](#许可)
+
+**用真实食材摆出一个小场景，再生成一张原创整盘美食图。** 缩小能读出里面发生的事，放大能看见食材的切面和质地。
+
+## 快速安装
+
+把这句话发给支持安装 Skill 且具备生图工具的 Agent。
 
 ```text
-使用 $food-art 生成 1 张原创食材造景图，整盘入镜，保存原图。
+帮我从 https://github.com/openall-create/food-art 安装美食入画 Skill。
+请把 .agents/skills/food-art 整个目录装到当前项目的技能目录，带上 assets 和许可文件。
 ```
+
+也可以在 Codex 中打开仓库目录直接用。[Skill 已放在项目的 `.agents/skills/` 下](.agents/skills/food-art/SKILL.md)。用 Codex CLI 的话，从终端打开这个目录。
+
+```sh
+git clone https://github.com/openall-create/food-art.git
+cd food-art
+codex
+```
+
+手动装进别的 Codex 项目时，将整个 `.agents/skills/food-art/` 复制到目标项目的 `.agents/skills/`，同时保留 [LICENSE](LICENSE)。
+
+## 怎么用
+
+直接发一条生图需求。
+
+```text
+用 $food-art 生成 1 张原创食材造景图，题材随机。用可辨认的食材摆出一个有动作的小场景。
+直接生图。整只盘子入镜，四边只露窄桌边。遮题复核后，把 PNG 原图和实际生图提示词保存到本项目。
+```
+
+- **有想画的菜。** 「用 `$food-art` 把椒盐杏鲍菇做成一幅风车巷小景，画一张，整盘入镜。」
+- **想出一组。** 「用 `$food-art` 出 3 张，题材随机，每张换一种菜和场景，遮题给我选。」
+- **只想收掉宽桌边。** 「用 `$food-art` 修这张图，只裁盘外多余的桌面，保留完整盘沿、原盘形和盘内像素。」
+
+可以只报张数。Agent 会选题、设计食材和造型、调用生图工具，再看实际图片复核。未指定位置时，原图及提示词放在 `outputs/food-art/`。
 
 ![柳沿浮斗，菠菜面卷成青浪，熟鸡胸小舟浮在浪间，整盘入镜](.agents/skills/food-art/assets/05-boat-in-green-waves.jpg)
 
 *《柳沿浮斗》 · 菠菜面配炖鸡胸*
-
-## 安装与调用
-
-1. **打开项目。** 用具备图像生成工具的 Codex 打开此仓库。项目已将 Skill 放在 [`.agents/skills/food-art/`](.agents/skills/food-art/SKILL.md)，直接在对话里输入上面的指令即可调用。
-2. **装到别的项目。** 把整个 `.agents/skills/food-art/` 目录复制到目标项目的 `.agents/skills/` 下。五张整盘参考图随目录安装。再从目标项目调用 `$food-art`。其他 Agent 可按各自的 Skill 安装方式加载同一个目录。
-3. **拿到出图。** Agent 会构思食材与场景、调用宿主的生图工具、打开实际图片做遮题复核，并保存原图与实际提示词。未指定位置时，输出放在本项目的 `outputs/food-art/`。
-
-只给张数时随机选题。你也可以指定一道菜、一个题材，或一张要返修的图。
 
 ## 作品示范
 
@@ -27,3 +51,9 @@
 | ![烤鸡搭成窗框，薄春卷皮半卷，露出亮窗](.agents/skills/food-art/assets/03-paper-window.jpg) | ![金色枫树斜立在糯米浅岸，糖汁绕成弯湾](.agents/skills/food-art/assets/04-maple-bank.jpg) |
 
 示范图由 AI 生成，展示整盘取景、食材造型和遮题可辨的画意。
+
+## 许可
+
+Skill、调用配置和文档使用 [MIT 许可](LICENSE)。五张示范图用于作品展示及在本 Skill 中作为取景参考，其他用途需另行取得授权。
+
+安装说明的组织方式参考了 [human-writing](https://github.com/KKKKhazix/human-writing)。
